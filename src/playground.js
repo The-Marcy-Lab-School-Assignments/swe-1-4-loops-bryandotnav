@@ -1,11 +1,11 @@
-// const {
-//   loop0UpTo10,
-//   loop5to10,
-//   loopEvenNumbersUpTo10,
-//   countdown5to0,
-//   loopUpToNum,
+ const {
+   loop0UpTo10,
+   loop5to10,
+   loopEvenNumbersUpTo10,
+   countdown5to0,
+   loopUpToNum,
 //   fizzbuzz,
-// } = require('./from-scratch');
+ } = require('./from-scratch');
 // const {
 //   whileToFor,
 //   continueGuardClause,
@@ -14,3 +14,9 @@
 //   brokenNested,
 //   brokenLoop,
 // } = require('./debug');
+
+//loop0UpTo10();
+//loop5to10();
+//loopEvenNumbersUpTo10();
+//countdown5to0();
+loopUpToNum(5);
